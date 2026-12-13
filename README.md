@@ -66,7 +66,7 @@ Programação de Algoritmos Escaláveis, Programação para Internet, Programaç
   <a href="https://www.linkedin.com/in/vitor-almeida-bb7934236/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://wa.me/5565992738553" target="_blank"><img src="https://img.shields.io/badge/-WhatsApp-%2325D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
   <a href="mailto:vial.almeida@icloud.com"><img src="https://img.shields.io/badge/-E--mail-%23333?style=for-the-badge&logo=icloud&logoColor=white"></a>
-  <a href="https://www.instagram.com/vg.almeida_22/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <a href="https://www.instagram.com/vitor_almeida.dev/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
 </div>
 
 ##
